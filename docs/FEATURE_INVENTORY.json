@@ -716,13 +716,23 @@
       "dependencies": "Identity and database",
       "acceptance": "Real authenticated accounts; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "NOT STARTED",
-      "testStatus": "INCOMPLETE",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "NOT STARTED",
-      "evidence": "None",
-      "blockers": "",
-      "nextAction": "Approved identity service"
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
+      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
+      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "implementationFiles": [
+        "db/001_accounts.sql",
+        "server/account-service.js",
+        "api/account.js",
+        "public/account-ui.js",
+        "scripts/migrate.mjs"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ]
     },
     {
       "id": "F038",
@@ -735,13 +745,23 @@
       "dependencies": "Identity and database",
       "acceptance": "Enforce authorization and tenant isolation; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "NOT STARTED",
-      "testStatus": "INCOMPLETE",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "NOT STARTED",
-      "evidence": "None",
-      "blockers": "",
-      "nextAction": "Server role and permission tests"
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
+      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
+      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "implementationFiles": [
+        "db/001_accounts.sql",
+        "server/account-service.js",
+        "api/account.js",
+        "public/account-ui.js",
+        "scripts/migrate.mjs"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ]
     },
     {
       "id": "F039",
@@ -754,13 +774,23 @@
       "dependencies": "Identity and database",
       "acceptance": "Durable users, progress, projects, drafts; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "NOT STARTED",
-      "testStatus": "INCOMPLETE",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "NOT STARTED",
-      "evidence": "None",
-      "blockers": "",
-      "nextAction": "Approved database and credentials"
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
+      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
+      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "implementationFiles": [
+        "db/001_accounts.sql",
+        "server/account-service.js",
+        "api/account.js",
+        "public/account-ui.js",
+        "scripts/migrate.mjs"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ]
     },
     {
       "id": "F040",
@@ -773,13 +803,23 @@
       "dependencies": "Identity and database",
       "acceptance": "Persist and restore authorized data; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "NOT STARTED",
-      "testStatus": "INCOMPLETE",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "NOT STARTED",
-      "evidence": "None",
-      "blockers": "",
-      "nextAction": "Backend identity and storage"
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
+      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
+      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "implementationFiles": [
+        "db/001_accounts.sql",
+        "server/account-service.js",
+        "api/account.js",
+        "public/account-ui.js",
+        "scripts/migrate.mjs"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ]
     },
     {
       "id": "F041",

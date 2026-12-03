@@ -1,5 +1,5 @@
 {
-  "status": "Internal NO-GO; web classroom and JS expansion implemented pending verification",
+  "status": "NO-GO; account and snapshot service implemented with database integration tests pending; managed service unconfigured",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -149,14 +149,14 @@
     "total": 78,
     "statusCounts": {
       "TESTED": 20,
-      "PARTIALLY IMPLEMENTED": 8,
+      "PARTIALLY IMPLEMENTED": 12,
       "IMPLEMENTED": 5,
-      "NOT STARTED": 43,
+      "NOT STARTED": 39,
       "BLOCKED": 2
     },
     "accepted": 0
   },
-  "next": "Verify new web and JS CI; F037-F040 identity and persistence",
+  "next": "Verify exact-head CI and deployed fail-closed API; then live isolated database authorization and trusted grading",
   "history": [
     {
       "commit": "4745930d873e3789dad49aee9346c7d3321b5693",

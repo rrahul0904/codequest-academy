@@ -1,6 +1,6 @@
 {
   "name": "codequest-academy",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,13 +8,16 @@
     "build": "node scripts/generate-sql.mjs && node scripts/check.mjs",
     "test:browser": "node tests/browser.mjs",
     "test:python": "node --test tests/python.test.mjs",
-    "pretest": "node scripts/generate-sql.mjs"
+    "pretest": "node scripts/generate-sql.mjs",
+    "db:migrate": "node scripts/migrate.mjs"
   },
   "dependencies": {
     "pyodide": "0.27.7",
-    "sql.js": "1.13.0"
+    "sql.js": "1.13.0",
+    "pg": "8.16.3"
   },
   "devDependencies": {
-    "playwright": "1.65.2"
+    "playwright": "1.65.2",
+    "@electric-sql/pglite": "0.3.14"
   }
 }
