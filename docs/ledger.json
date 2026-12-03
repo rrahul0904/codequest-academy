@@ -1,5 +1,5 @@
 {
-  "status": "NO-GO: source-specification corrections implemented; exact-head CI pending",
+  "status": "NO-GO: catalog/input/reference and multi-file workspace implementation; CI pending",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -145,17 +145,17 @@
   "inventory": {
     "path": "FEATURE_INVENTORY.json",
     "denominator": "provisional",
-    "total": 92,
+    "total": 95,
     "statusCounts": {
-      "TESTED": 29,
-      "PARTIALLY IMPLEMENTED": 15,
-      "NOT STARTED": 38,
-      "IMPLEMENTED": 8,
+      "TESTED": 28,
+      "PARTIALLY IMPLEMENTED": 18,
+      "NOT STARTED": 37,
+      "IMPLEMENTED": 10,
       "BLOCKED": 2
     },
     "accepted": 0
   },
-  "next": "Verify current CI; next F009 DOM events and F030 file tree, source-level discovery remains incomplete",
+  "next": "Verify current CI; F009 JavaScript DOM/events; F032 secure publishing; live managed DB",
   "history": [
     {
       "commit": "4745930d873e3789dad49aee9346c7d3321b5693",

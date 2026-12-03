@@ -570,13 +570,22 @@
       "dependencies": "Application UI and domain services",
       "acceptance": "Edit HTML, CSS and JS; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "IMPLEMENTED",
-      "testStatus": "PENDING",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "IMPLEMENTED",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED product release: nested files, media upload and live preview; exact controls UNKNOWN",
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "Code present",
       "blockers": "",
-      "nextAction": "Dedicated tab persistence tests"
+      "nextAction": "Verify file lifecycle/browser; full editor formats, cloud storage and publication remain.",
+      "implementationFiles": [
+        "public/workspace-fs.js",
+        "public/studio-ui.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/workspace.test.mjs",
+        "tests/browser.mjs"
+      ]
     },
     {
       "id": "F029",
@@ -589,13 +598,22 @@
       "dependencies": "Application UI and domain services",
       "acceptance": "Sandboxed rendering; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "TESTED",
-      "testStatus": "SCOPED PASS",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "TESTED",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED product release: nested files, media upload and live preview; exact controls UNKNOWN",
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "CI preview heading",
       "blockers": "",
-      "nextAction": "Cross-browser and security probes"
+      "nextAction": "Verify file lifecycle/browser; full editor formats, cloud storage and publication remain.",
+      "implementationFiles": [
+        "public/workspace-fs.js",
+        "public/studio-ui.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/workspace.test.mjs",
+        "tests/browser.mjs"
+      ]
     },
     {
       "id": "F030",
@@ -608,13 +626,22 @@
       "dependencies": "Application UI and domain services",
       "acceptance": "Create, rename, move and delete files; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "NOT STARTED",
-      "testStatus": "INCOMPLETE",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "NOT STARTED",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED product release: nested files, media upload and live preview; exact controls UNKNOWN",
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "None",
       "blockers": "",
-      "nextAction": "Virtual file system and validation"
+      "nextAction": "Verify file lifecycle/browser; full editor formats, cloud storage and publication remain.",
+      "implementationFiles": [
+        "public/workspace-fs.js",
+        "public/studio-ui.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/workspace.test.mjs",
+        "tests/browser.mjs"
+      ]
     },
     {
       "id": "F031",
@@ -1963,6 +1990,90 @@
       ],
       "blockers": "Exact source interactions and visual parity unknown",
       "nextAction": "Verify exact-head regression, compare against authorized source interaction when available."
+    },
+    {
+      "id": "F030.01",
+      "parentId": "F030",
+      "module": "STUDIO",
+      "screen": "S08",
+      "feature": "Nested file and folder management",
+      "subfeature": "Nested file and folder management",
+      "expected": "Create, edit, rename/move and delete local nested files/folders; validate paths and preserve entry file.",
+      "workflow": "Create, edit, rename/move and delete local nested files/folders; validate paths and preserve entry file.",
+      "dependencies": "Local workspace and sandbox",
+      "priority": "P0",
+      "acceptance": "Create, edit, rename/move and delete local nested files/folders; validate paths and preserve entry file.",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "sourceCoverage": "OBSERVED product release; exact UI and supported formats UNKNOWN",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Source-specification implementation; not direct source interaction",
+      "implementationFiles": [
+        "public/workspace-fs.js",
+        "public/studio-ui.js"
+      ],
+      "tests": [
+        "tests/workspace.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Cloud persistence, hosting and visual equivalence not established",
+      "nextAction": "Verify exact head and inspect source interaction when authorized."
+    },
+    {
+      "id": "F030.02",
+      "parentId": "F030",
+      "module": "STUDIO",
+      "screen": "S08",
+      "feature": "Local media asset upload",
+      "subfeature": "Local media asset upload",
+      "expected": "Upload supported raster image/audio/video; resolve local asset references in preview.",
+      "workflow": "Upload supported raster image/audio/video; resolve local asset references in preview.",
+      "dependencies": "Local workspace and sandbox",
+      "priority": "P0",
+      "acceptance": "Upload supported raster image/audio/video; resolve local asset references in preview.",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "sourceCoverage": "OBSERVED product release; exact UI and supported formats UNKNOWN",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Source-specification implementation; not direct source interaction",
+      "implementationFiles": [
+        "public/workspace-fs.js",
+        "public/studio-ui.js"
+      ],
+      "tests": [
+        "tests/workspace.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Cloud persistence, hosting and visual equivalence not established",
+      "nextAction": "Verify exact head and inspect source interaction when authorized."
+    },
+    {
+      "id": "F029.01",
+      "parentId": "F029",
+      "module": "STUDIO",
+      "screen": "S08",
+      "feature": "Live preview for local linked files",
+      "subfeature": "Live preview for local linked files",
+      "expected": "Render index page with linked local CSS/JS/assets; update on edits and report missing references.",
+      "workflow": "Render index page with linked local CSS/JS/assets; update on edits and report missing references.",
+      "dependencies": "Local workspace and sandbox",
+      "priority": "P0",
+      "acceptance": "Render index page with linked local CSS/JS/assets; update on edits and report missing references.",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "sourceCoverage": "OBSERVED product release; exact UI and supported formats UNKNOWN",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Source-specification implementation; not direct source interaction",
+      "implementationFiles": [
+        "public/workspace-fs.js",
+        "public/studio-ui.js"
+      ],
+      "tests": [
+        "tests/workspace.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Cloud persistence, hosting and visual equivalence not established",
+      "nextAction": "Verify exact head and inspect source interaction when authorized."
     }
   ]
 }
