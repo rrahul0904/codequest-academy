@@ -1,0 +1,221 @@
+{
+  "benchmark": "https://www.codedex.io/",
+  "observed_at": "2026-12-02",
+  "intent": "Source-led functional and visual parity; no scope substitutions. Exact protected content/assets require permission or verified license; independently author equivalents otherwise.",
+  "source_pages": [
+    {
+      "url": "https://www.codedex.io/",
+      "surface": "Homepage and Learn/Practice/Build/Community/Pricing navigation",
+      "status": "PARTIAL"
+    },
+    {
+      "url": "https://www.codedex.io/courses",
+      "surface": "26 subjects; 3 publicly enumerated paths",
+      "status": "CATALOG_IMPLEMENTED_CONTENT_PARTIAL"
+    },
+    {
+      "url": "https://www.codedex.io/python",
+      "surface": "Course outline and exercises",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "url": "https://www.codedex.io/c-sharp",
+      "surface": "52 exercises, checkpoint, final project, certificate",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "url": "https://www.codedex.io/projects",
+      "surface": "Project tutorials, discovery",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "url": "https://www.codedex.io/daily-challenge",
+      "surface": "Practice archive",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "url": "https://www.codedex.io/pricing",
+      "surface": "Membership, mentor support, AI, certificates, billing",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "url": "https://www.codedex.io/educators",
+      "surface": "Classroom and educator access",
+      "status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "courses": [
+    {
+      "id": "intermediate-java",
+      "title": "Intermediate Java",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "gen-ai",
+      "title": "Generative AI",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "python",
+      "title": "Python",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "html",
+      "title": "HTML",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "css",
+      "title": "CSS",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript",
+      "content_status": "8_ORIGINAL_EXERCISES_PARTIAL",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "command-line",
+      "title": "Command Line",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "git",
+      "title": "Git & GitHub",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "react",
+      "title": "React",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "intermediate-python",
+      "title": "Intermediate Python",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "numpy",
+      "title": "NumPy",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "sql",
+      "title": "SQL",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "intermediate-javascript",
+      "title": "Intermediate JavaScript",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "p5js",
+      "title": "p5.js",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "cpp",
+      "title": "C++",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "java",
+      "title": "Java",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "nodejs",
+      "title": "Node.js",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "data-structures-algorithms",
+      "title": "Data Structures & Algorithms",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "phaser",
+      "title": "Phaser",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "pandas",
+      "title": "Pandas",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "machine-learning",
+      "title": "Machine Learning",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "github-copilot",
+      "title": "GitHub Copilot",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "lua",
+      "title": "Lua",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "matplotlib",
+      "title": "Matplotlib",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "c-sharp",
+      "title": "C#",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    },
+    {
+      "id": "ui-ux",
+      "title": "UI/UX Design",
+      "content_status": "NOT_STARTED",
+      "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
+    }
+  ],
+  "gates": [
+    "public and authenticated screen inventory",
+    "per-course chapter and exercise reconciliation",
+    "license evidence for every imported asset and lesson",
+    "visual comparison desktop/mobile",
+    "all routes interactive",
+    "real isolated grading and persistence",
+    "independent browser checks",
+    "release approval"
+  ],
+  "limitations": [
+    "No source screenshot capture",
+    "No paid account or private API inspection",
+    "No exact proprietary content/branding import",
+    "Catalog entries do not equal completed courses"
+  ]
+}
