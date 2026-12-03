@@ -1,5 +1,5 @@
 {
-  "status": "NO-GO; source-specification corrections, multi-file studio and DOM event implementation; latest verification pending",
+  "status": "NO-GO; source index chapter alignment and account test race repair; latest CI pending",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -137,27 +137,27 @@
     "Full reference inventory and independent acceptance unavailable"
   ],
   "lastVerified": {
-    "commit": "c866bec9a26d0306c859bcf4921716f17c80b92f",
-    "run": 47205023511,
-    "tests": 164,
+    "commit": "24e8fa6904a074357eca46f65501345c7612bfe7",
+    "run": 47205441733,
+    "tests": 169,
     "failed": 0,
-    "browser": "Core, account and source-contract browser pass",
-    "artifact": 15774935234
+    "browser": "Core and account browser pass, studio lifecycle pass",
+    "artifact": 15775210885
   },
   "inventory": {
     "path": "FEATURE_INVENTORY.json",
     "denominator": "provisional",
-    "total": 98,
+    "total": 101,
     "statusCounts": {
-      "TESTED": 32,
-      "PARTIALLY IMPLEMENTED": 18,
+      "TESTED": 37,
+      "PARTIALLY IMPLEMENTED": 19,
       "NOT STARTED": 37,
-      "IMPLEMENTED": 9,
+      "IMPLEMENTED": 6,
       "BLOCKED": 2
     },
     "accepted": 0
   },
-  "next": "Verify studio and DOM exact-head CI, then F032 publishing, F031 snapshots, remaining curriculum and live DB.",
+  "next": "Verify exact head; C07 command-line course (source index two chapters); F032 secure publishing, F031 snapshots and managed DB",
   "history": [
     {
       "commit": "4745930d873e3789dad49aee9346c7d3321b5693",

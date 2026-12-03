@@ -4,3 +4,5 @@ Canonical repository rrahul0904/codequest-academy; branch implementation/academy
 Second change: F030.01 nested file/folder CRUD, F030.02 local uploads and F029.01 live local preview. Workspace is browser-local and not included in existing cloud practice snapshots; module scripts, cross-page navigation and hosted projects remain unsupported. Verify full CI then address F009 DOM/events and secure publishing.
 
 Third change: F009.01-.03 six DOM/event lessons and independent event-sequence assessment; interactive preview in opaque sandbox. Exact source lesson behavior unverified. Client-side JS iframe has no hard CPU isolation; not trusted evaluation. Verify full CI before accepting.
+
+Fourth change: reconcile HTML (four chapters), CSS (five chapters), JS (eight chapters) to pinned public course indexes; 23 original HTML/CSS exercises added. CI 14 core DOM browser passed but account dialog acceptance raced with navigation; now await dialog and actual restored localStorage state. Exact-head CI pending. Next C07 command-line source inventory (two chapters), additional content and secure publishing. Source identifying refs remain outside shipping tree.
