@@ -1,6 +1,6 @@
 {
   "benchmark": "https://www.codedex.io/",
-  "observed_at": "2026-12-02",
+  "observed_at": "2026-12-03",
   "intent": "Source-led functional and visual parity; no scope substitutions. Exact protected content/assets require permission or verified license; independently author equivalents otherwise.",
   "source_pages": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://www.codedex.io/python",
       "surface": "Course outline and exercises",
-      "status": "NOT_IMPLEMENTED"
+      "status": "EXERCISES_IMPLEMENTED_RUNTIME_QA_PENDING"
     },
     {
       "url": "https://www.codedex.io/c-sharp",
@@ -60,7 +60,7 @@
     {
       "id": "python",
       "title": "Python",
-      "content_status": "NOT_STARTED",
+      "content_status": "43_ORIGINAL_EXERCISES_8_CHAPTERS_IMPLEMENTED_PROJECTS_PENDING",
       "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
     },
     {
@@ -217,5 +217,21 @@
     "No paid account or private API inspection",
     "No exact proprietary content/branding import",
     "Catalog entries do not equal completed courses"
-  ]
+  ],
+  "python": {
+    "source": "https://www.codedex.io/python",
+    "chapters": 8,
+    "exercises": 43,
+    "implementation": "Original text and exercises; real Python WASM, browser-local grading",
+    "pending": [
+      "checkpoint project",
+      "final project",
+      "chapter rewards",
+      "bonus articles",
+      "challenge packs",
+      "verified credentials",
+      "authenticated cross-device progress",
+      "exact visual comparison"
+    ]
+  }
 }

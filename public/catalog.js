@@ -15,7 +15,7 @@ export const courses=[
     "id": "python",
     "title": "Python",
     "category": "Programming",
-    "available": false
+    "available": true
   },
   {
     "id": "html",

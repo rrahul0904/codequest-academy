@@ -1,4 +1,4 @@
 # CodeQuest Academy
-Original interactive coding academy. Preview slice: eight JavaScript missions, browser-local practice, sandboxed project preview. No accounts, server-authoritative grading, payments or public project hosting yet.
+Independent learning platform. Preview: 43 original Python exercises across 8 chapters, 8 JavaScript exercises, 26 catalog entries, local project studio. Browser-local grading only; not a credential or production service.
 
-Run: node --test tests/*.test.mjs; then python3 -m http.server 8000 --directory public. See docs/ledger.json. Vercel static output directory: public.
+Run `npm install`, `npm test`, `npm run build`, `npx playwright install chromium`, `npm run test:browser`. Vercel builds public/ including pinned Pyodide assets. See docs/source-parity.json for open gaps.

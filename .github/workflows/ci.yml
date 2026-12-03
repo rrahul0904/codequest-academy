@@ -10,6 +10,9 @@ jobs:
         with:
           persist-credentials: false
       - run: node --version
+      - run: npm install --ignore-scripts
       - run: npm test
       - run: npm run build
-      - run: node --check public/app.js && node --check public/worker.js
+      - run: node --check public/app.js && node --check public/worker.js && node --check public/sandbox.js
+      - run: npx playwright install chromium --with-deps
+      - run: npm run test:browser
