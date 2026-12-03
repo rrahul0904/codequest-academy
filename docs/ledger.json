@@ -1,5 +1,5 @@
 {
-  "status": "NO-GO; core web lessons and DB service tested; account browser fix pending verification",
+  "status": "NO-GO: source-specification corrections implemented; exact-head CI pending",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -137,27 +137,25 @@
     "Full reference inventory and independent acceptance unavailable"
   ],
   "lastVerified": {
-    "commit": "dcd5624f8b6bb3b013364dbf2a73310b62e8a08c",
-    "run": 47190261942,
-    "tests": 155,
-    "failed": 0,
-    "browser": "Core Chromium passed; account integration passed in embedded Postgres, account browser not yet run",
-    "deployment": "dpl_2p4P6iGPQhCmMYnuFDZVaCHgA8x9 READY; status HTTP 200 ready:false, session HTTP 503"
+    "commit": "00cc8e88da1f70b51507afa1953f4d29a37bb0c5",
+    "run": 47190806627,
+    "ci": "success",
+    "deployment": "dpl_96ZsPeeS9CkTiVwF3Txhn6JCLZKm READY"
   },
   "inventory": {
     "path": "FEATURE_INVENTORY.json",
     "denominator": "provisional",
-    "total": 88,
+    "total": 92,
     "statusCounts": {
       "TESTED": 29,
-      "PARTIALLY IMPLEMENTED": 13,
-      "NOT STARTED": 39,
-      "IMPLEMENTED": 5,
+      "PARTIALLY IMPLEMENTED": 15,
+      "NOT STARTED": 38,
+      "IMPLEMENTED": 8,
       "BLOCKED": 2
     },
     "accepted": 0
   },
-  "next": "Verify account browser regression, then F019 stdin and F009 DOM/events, F030-031 studio, approved DB live activation",
+  "next": "Verify current CI; next F009 DOM events and F030 file tree, source-level discovery remains incomplete",
   "history": [
     {
       "commit": "4745930d873e3789dad49aee9346c7d3321b5693",

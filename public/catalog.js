@@ -189,4 +189,5 @@ export const journeys=[
     ]
   }
 ];
-export function filterCourses(query="",category="All"){const q=query.trim().toLowerCase();return courses.filter(c=>(category==="All"||c.category===category)&&c.title.toLowerCase().includes(q));}
+const beginners=new Set(["python","html","css","javascript","command-line","sql","cpp","java","pandas","c-sharp","ui-ux"]);const certificates=new Set(["python","html","css","javascript","react","cpp","java","c-sharp"]);for(const c of courses){c.difficulty=beginners.has(c.id)?"Beginner":"Intermediate";c.certificatePath=certificates.has(c.id)}
+export function filterCourses(query="",category="All",difficulty="All"){const q=query.trim().toLowerCase();return courses.filter(c=>(category==="All"||c.category===category||category==="Python"&&["python","intermediate-python"].includes(c.id))&&(difficulty==="All"||c.difficulty===difficulty)&&c.title.toLowerCase().includes(q));}

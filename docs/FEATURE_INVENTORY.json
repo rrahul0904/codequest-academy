@@ -31,13 +31,21 @@
       "dependencies": "Application UI and domain services",
       "acceptance": "Filter playable subjects by query/category; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "TESTED",
-      "testStatus": "SCOPED PASS",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "TESTED",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED public catalog search, clear, difficulty controls and ordered journey membership",
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "CI local browser",
       "blockers": "",
-      "nextAction": "Difficulty filters and full subject availability"
+      "nextAction": "Verify new controls; further journey and visual acceptance pending.",
+      "implementationFiles": [
+        "public/catalog.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ]
     },
     {
       "id": "F003",
@@ -51,12 +59,20 @@
       "acceptance": "Sequence courses per journey; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "INCOMPLETE",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED public catalog search, clear, difficulty controls and ordered journey membership",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "Catalog and journey references tested",
       "blockers": "",
-      "nextAction": "Complete all path curriculum and verify all journeys"
+      "nextAction": "Verify new controls; further journey and visual acceptance pending.",
+      "implementationFiles": [
+        "public/catalog.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ]
     },
     {
       "id": "F004",
@@ -373,13 +389,23 @@
       "dependencies": "Application UI and domain services",
       "acceptance": "Support interactive user input; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "NOT STARTED",
-      "testStatus": "INCOMPLETE",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "NOT STARTED",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED public chapter and input challenge; exact terminal controls UNKNOWN",
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "None",
       "blockers": "",
-      "nextAction": "Define stdin contracts and input controls"
+      "nextAction": "Verify input tests; live interactive input and additional runtimes pending",
+      "implementationFiles": [
+        "public/python-engine.js",
+        "public/sandbox.js",
+        "public/python-supplement.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ]
     },
     {
       "id": "F020",
@@ -1812,11 +1838,11 @@
       "dependencies": "Identity and database",
       "acceptance": "Browser account save/restore and stale snapshot recovery with positive and negative test evidence",
       "priority": "P0",
-      "status": "IMPLEMENTED",
-      "testStatus": "PENDING",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
       "sourceCoverage": "Reference detail unverified",
-      "targetCoverage": "IMPLEMENTED",
-      "evidence": "New exact-head browser regression pending",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 11 successful; embedded account browser regression, live DB still unavailable",
       "implementationFiles": [
         "public/account-ui.js"
       ],
@@ -1825,6 +1851,118 @@
       ],
       "blockers": "Independent/live parity not established",
       "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F005.01",
+      "parentId": "F005",
+      "module": "LEARN",
+      "screen": "S03",
+      "feature": "Two printable Python references unlock after chapters 4 and 8",
+      "subfeature": "Two printable Python references unlock after chapters 4 and 8",
+      "sourceCoverage": "OBSERVED public course map; underlying printable content UNKNOWN",
+      "expected": "Independently authored printable reference pages and download, locked until required chapters pass",
+      "workflow": "Independently authored printable reference pages and download, locked until required chapters pass",
+      "dependencies": "Application UI and domain services",
+      "priority": "P0",
+      "acceptance": "Independently authored printable reference pages and download, locked until required chapters pass",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "implementationFiles": [
+        "public/python-supplement.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Exact source interactions and visual parity unknown",
+      "nextAction": "Verify exact-head regression, compare against authorized source interaction when available."
+    },
+    {
+      "id": "F019.01",
+      "parentId": "F019",
+      "module": "EDIT",
+      "screen": "S04",
+      "feature": "Python program reads user-provided text and integer lines",
+      "subfeature": "Python program reads user-provided text and integer lines",
+      "sourceCoverage": "OBSERVED public input lesson objective and challenge input contract",
+      "expected": "Actual Python input() reads supplied lines; varying values produce appropriate results; missing input fails",
+      "workflow": "Actual Python input() reads supplied lines; varying values produce appropriate results; missing input fails",
+      "dependencies": "Application UI and domain services",
+      "priority": "P0",
+      "acceptance": "Actual Python input() reads supplied lines; varying values produce appropriate results; missing input fails",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "implementationFiles": [
+        "public/python-engine.js",
+        "public/sandbox.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Exact source interactions and visual parity unknown",
+      "nextAction": "Verify exact-head regression, compare against authorized source interaction when available."
+    },
+    {
+      "id": "F002.01",
+      "parentId": "F002",
+      "module": "DISC",
+      "screen": "S02",
+      "feature": "Catalog search, difficulty and clear controls",
+      "subfeature": "Catalog search, difficulty and clear controls",
+      "sourceCoverage": "OBSERVED public catalog controls",
+      "expected": "Filter by difficulty and query, reset filters, show empty state",
+      "workflow": "Filter by difficulty and query, reset filters, show empty state",
+      "dependencies": "Application UI and domain services",
+      "priority": "P0",
+      "acceptance": "Filter by difficulty and query, reset filters, show empty state",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "implementationFiles": [
+        "public/catalog.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Exact source interactions and visual parity unknown",
+      "nextAction": "Verify exact-head regression, compare against authorized source interaction when available."
+    },
+    {
+      "id": "F003.01",
+      "parentId": "F003",
+      "module": "DISC",
+      "screen": "S02",
+      "feature": "Ordered eight-course web learning path",
+      "subfeature": "Ordered eight-course web learning path",
+      "sourceCoverage": "OBSERVED public web journey sequence",
+      "expected": "All eight course entries shown; unavailable items explicitly marked, not fake links",
+      "workflow": "All eight course entries shown; unavailable items explicitly marked, not fake links",
+      "dependencies": "Application UI and domain services",
+      "priority": "P0",
+      "acceptance": "All eight course entries shown; unavailable items explicitly marked, not fake links",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "implementationFiles": [
+        "public/catalog.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/source-contracts.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Exact source interactions and visual parity unknown",
+      "nextAction": "Verify exact-head regression, compare against authorized source interaction when available."
     }
   ]
 }
