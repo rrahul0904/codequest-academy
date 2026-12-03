@@ -1,5 +1,5 @@
 {
-  "status": "preview candidate; no production acceptance",
+  "status": "Python exercise runtime implemented; browser acceptance pending",
   "source": "https://www.codedex.io/",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
@@ -130,11 +130,26 @@
     }
   ],
   "limitations": [
-    "Browser-local progress only",
-    "Client-visible grading, not trusted",
-    "JavaScript only",
-    "Studio previews only, no publication",
+    "Browser-local grading and progress; not trusted",
+    "43 Python and 8 JavaScript original exercises; remaining catalog unavailable",
+    "Checkpoint and final projects pending",
+    "Studio local preview only",
     "No authentication or payments",
-    "CI and deployed browser must be verified"
-  ]
+    "No production release approval"
+  ],
+  "lastVerified": {
+    "commit": "0e58530950ff8fb0647cee0402c33a111871edb2",
+    "unitTests": {
+      "passed": 67,
+      "failed": 0,
+      "run": 47042353065
+    },
+    "deployment": {
+      "id": "dpl_7dQjPXv6neQQF6A5YvpjnHK1Qou5",
+      "status": "READY",
+      "target": "preview"
+    },
+    "browser": "Blocked by Playwright 1.51.1 unsupported Ubuntu 26.04; upgrading and pinning runner",
+    "dependencyAudit": "Previous install reported 1 high vulnerability; must recheck"
+  }
 }

@@ -13,6 +13,6 @@
     "pyodide": "0.27.7"
   },
   "devDependencies": {
-    "playwright": "1.51.1"
+    "playwright": "1.65.2"
   }
 }
