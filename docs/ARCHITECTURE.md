@@ -1,0 +1,2 @@
+# Architecture
+Current: static ES modules, hash router, localStorage, opaque sandbox iframe and worker, Pyodide and SQLite WASM, HTML/CSS/JS preview iframe. Build-time content generation; no database or user API. Future: server authentication and authorization, durable relational store, versioned curriculum, trusted isolated grading queue, asset storage and project publishing. No credentials in tree. Approval needed for billable dependencies.

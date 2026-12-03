@@ -1,0 +1,2 @@
+# Release verification
+Verified base preview dpl_BdHmmWgev55JzKmfArwdsBySEJiN READY at SHA 4745930d873e3789dad49aee9346c7d3321b5693; deployed SQL content HTTP 200. Local Chromium passed, live interactive browser not independently verified. No production promotion. New revision verification pending at authoring time.

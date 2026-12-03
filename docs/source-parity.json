@@ -222,18 +222,19 @@
     "exercises": 43,
     "implementation": "Original text and exercises; real Python WASM, browser-local grading",
     "pending": [
-      "bonus articles",
-      "challenge packs",
+      "exact-head CI and screenshots",
+      "complete concept reconciliation",
       "verified credentials",
       "authenticated cross-device progress",
-      "independent visual comparison",
-      "exact-head project browser acceptance"
+      "independent visual comparison"
     ],
     "projects": {
       "checkpointChoices": 3,
       "finalChoices": 2,
       "localAssessment": true
-    }
+    },
+    "articles": 8,
+    "challenges": 16
   },
   "sql": {
     "chapters": 4,

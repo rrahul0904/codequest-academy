@@ -1,0 +1,2 @@
+# Implementation roadmap
+1. Resolve current CI and confidentiality. 2. F010 HTML/CSS runtime and curriculum. 3. F009 expand JavaScript. 4. F037-F040 authentication and durable storage, then trusted grader. 5. Complete remaining courses. 6. Studio file CRUD, publishing, community, tutoring, educator and credentials. 7. Independent acceptance and internal deployment. Keep priorities and feature IDs in FEATURE_INVENTORY.json.

@@ -1,5 +1,5 @@
 {
-  "status": "SQL curriculum and shipping-tree cleanup; latest verification pending",
+  "status": "Internal release NO-GO; expanded supplemental learning and provisional feature inventory",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -136,10 +136,42 @@
     "No authenticated persistence or verified credentials"
   ],
   "lastVerified": {
-    "commit": "0b858b27d18d008b8a7d356e9bcf65f8428ec992",
-    "run": 47152046895,
-    "ci": "success",
-    "preview": "READY",
-    "browser": "CI local server; deployed browser not independently verified"
-  }
+    "commit": "4745930d873e3789dad49aee9346c7d3321b5693",
+    "run": 47156138310,
+    "tests": 106,
+    "failed": 0,
+    "browser": "CI local server passed",
+    "audit": "No reported vulnerabilities",
+    "deployment": "dpl_BdHmmWgev55JzKmfArwdsBySEJiN READY; SQL content HTTP 200",
+    "currentTreeLeakScan": {
+      "trackedFiles": 31,
+      "matches": 0,
+      "scope": "Case-insensitive identifier scan; historical commits retained"
+    }
+  },
+  "inventory": {
+    "path": "FEATURE_INVENTORY.json",
+    "denominator": "provisional",
+    "total": 78,
+    "statusCounts": {
+      "TESTED": 17,
+      "PARTIALLY IMPLEMENTED": 6,
+      "IMPLEMENTED": 7,
+      "NOT STARTED": 46,
+      "BLOCKED": 2
+    },
+    "accepted": 0
+  },
+  "next": "F010 HTML/CSS isolated render and grading; first verify this commit's CI",
+  "history": [
+    {
+      "commit": "4745930d873e3789dad49aee9346c7d3321b5693",
+      "tests": 106,
+      "passed": true
+    },
+    {
+      "change": "Python supplements, practice filter, screenshot evidence and engineering artifacts",
+      "status": "IMPLEMENTED_PENDING_EXACT_HEAD_CI"
+    }
+  ]
 }

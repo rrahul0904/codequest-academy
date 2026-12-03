@@ -1,0 +1,2 @@
+# Deployment guide
+Existing Vercel project codequest-academy, approved team BruceWayne Enterprises. Git integration deploys preview branch automatically. npm install; npm test; npm run build; npm run test:browser. Verify deployed SHA and assets with authorized access. Never promote without acceptance; no new project or billable service.

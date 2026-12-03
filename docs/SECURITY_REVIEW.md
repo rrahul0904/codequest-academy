@@ -1,0 +1,2 @@
+# Security review
+Browser-local grading and XP are mutable and not authoritative. Runtime workers are isolated by sandbox frames and CSP, but escape/resource exhaustion and comprehensive security review not accepted. Existing repository public and history retained; current-tree name scan clean at base revision. No credentials or paid services added. Protected preview only; verify unauthorized access separately. Release NO-GO.

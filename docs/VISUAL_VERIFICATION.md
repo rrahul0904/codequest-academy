@@ -1,0 +1,2 @@
+# Visual verification
+CI browser screenshots configured: home desktop/mobile, Python course, SQL course, completed challenge. Artifact browser-evidence; verify actual exact-head run and artifact. Not an independent visual comparison. Other screens, accessibility and cross-browser coverage incomplete.

@@ -1,0 +1,2 @@
+# Handover
+Canonical repo: rrahul0904/codequest-academy. Branch implementation/academy-preview. Base verified SHA 4745930d873e3789dad49aee9346c7d3321b5693, CI 7. Latest branch adds supplements and inventory; verify exact CI. Next F010: original HTML/CSS lessons, isolated preview and assertions, accessible controls; regress Python, JS, SQL, projects and practice. No Docker, no merge or production promotion.

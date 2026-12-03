@@ -1,0 +1,2 @@
+# Release readiness
+NO-GO. Missing durable identity and data, trusted grader, 23 non-playable subjects, complete JavaScript, extensive product modules, independent QA and repository confidentiality. See BLOCKERS.md and FEATURE_INVENTORY.json.

@@ -1,0 +1,2 @@
+# Product specification
+Independent internal coding academy. Learn via original courses, practice via graded exercises, create projects, track progress and support authorized learning roles. No commercial collection or public release authorized. Existing implementation is browser-local; future identity, persistence, trusted grading and projects require approved services. All 26 subject records remain in scope; unavailable ones are not advertised as playable. See FEATURE_INVENTORY.json.

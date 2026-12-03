@@ -1,0 +1,2 @@
+# Visual build plan
+S01 home → S02 catalog → S03 course → S04 classroom; S05 practice → S10 field guide / S11 challenge; S06 projects → S07 project editor; S08 studio; S09 profile. Desktop and responsive CSS. Planned S12-S21 see SCREEN_INVENTORY.json. CI captures five screenshots; independent visual comparison and comprehensive device coverage pending.

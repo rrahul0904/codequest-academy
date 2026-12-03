@@ -1,0 +1,2 @@
+# Verified base test receipt
+SHA 4745930d873e3789dad49aee9346c7d3321b5693; GitHub Actions run 47156138310: 106 tests passed, zero failures, build and Chromium journey passed, no reported vulnerabilities. New supplemental revision not yet verified at authoring time. Use exact head workflow logs.

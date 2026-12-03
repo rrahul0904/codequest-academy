@@ -17,3 +17,12 @@ jobs:
       - run: node --check public/app.js && node --check public/worker.js && node --check public/sandbox.js
       - run: npx playwright install chromium --with-deps
       - run: npm run test:browser
+
+      - name: Preserve browser evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: browser-evidence
+          path: test-results/screenshots/
+          if-no-files-found: warn
+          retention-days: 7

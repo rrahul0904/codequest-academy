@@ -1,0 +1,2 @@
+# Shipping contract
+All authorized features and screens mapped to test evidence, no critical missing functions, original assets and content, real auth and persistence, trusted grading, full curriculum, accessibility/security review, independent browser and visual parity verification, protected internal deployment at exact verified SHA. No public promotion or commercial collection. Status NO-GO.
