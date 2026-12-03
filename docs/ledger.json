@@ -1,5 +1,5 @@
 {
-  "status": "NO-GO: catalog/input/reference and multi-file workspace implementation; CI pending",
+  "status": "NO-GO; source-specification corrections, multi-file studio and DOM event implementation; latest verification pending",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -137,25 +137,27 @@
     "Full reference inventory and independent acceptance unavailable"
   ],
   "lastVerified": {
-    "commit": "00cc8e88da1f70b51507afa1953f4d29a37bb0c5",
-    "run": 47190806627,
-    "ci": "success",
-    "deployment": "dpl_96ZsPeeS9CkTiVwF3Txhn6JCLZKm READY"
+    "commit": "c866bec9a26d0306c859bcf4921716f17c80b92f",
+    "run": 47205023511,
+    "tests": 164,
+    "failed": 0,
+    "browser": "Core, account and source-contract browser pass",
+    "artifact": 15774935234
   },
   "inventory": {
     "path": "FEATURE_INVENTORY.json",
     "denominator": "provisional",
-    "total": 95,
+    "total": 98,
     "statusCounts": {
-      "TESTED": 28,
+      "TESTED": 32,
       "PARTIALLY IMPLEMENTED": 18,
       "NOT STARTED": 37,
-      "IMPLEMENTED": 10,
+      "IMPLEMENTED": 9,
       "BLOCKED": 2
     },
     "accepted": 0
   },
-  "next": "Verify current CI; F009 JavaScript DOM/events; F032 secure publishing; live managed DB",
+  "next": "Verify studio and DOM exact-head CI, then F032 publishing, F031 snapshots, remaining curriculum and live DB.",
   "history": [
     {
       "commit": "4745930d873e3789dad49aee9346c7d3321b5693",

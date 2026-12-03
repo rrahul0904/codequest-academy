@@ -1,0 +1,13 @@
+function frameRunner({token,code,lesson,submit}){
+const send=parent.postMessage.bind(parent),report=result=>send({token,result},"*");
+const stage=document.querySelector("#stage");
+function reset(){stage.innerHTML=lesson.fixture;new Function('"use strict";\n'+code)()}
+function step(s){const el=document.querySelector(s.click||s.input||s.key);if(!el)throw Error("Required element missing");if(s.click)el.click();else if(s.input){el.value=s.value;el.dispatchEvent(new Event("input",{bubbles:true}))}else el.dispatchEvent(new KeyboardEvent("keydown",{key:s.value,bubbles:true,cancelable:true}))}
+function check(c){const nodes=document.querySelectorAll(c.selector),el=nodes[0];let ok=c.count!==undefined?nodes.length===c.count:!!el;if(c.text!==undefined)ok=ok&&el?.textContent.trim()===c.text;if(c.value!==undefined)ok=ok&&el?.value===c.value;if(c.className)ok=ok&&el?.classList.contains(c.className)===c.present;return !!ok}
+try{if(!submit){reset();report({ok:true,checks:[],output:["Interact with the preview."]});return}const checks=[];for(const [i,s] of lesson.scenarios.entries()){try{reset();for(const a of s.steps)step(a);checks.push({label:"Scenario "+(i+1),pass:s.checks.every(check)})}catch{checks.push({label:"Scenario "+(i+1),pass:false})}}reset();report({ok:checks.every(c=>c.pass),checks,output:["Event sequences checked. Preview reset for experimentation."]})}catch(e){report({ok:false,checks:[],output:[],error:String(e.message||e).slice(0,500)})}
+}
+export function runDOM(frame,code,lesson,submit,onResult){let done=false,timer;const token=crypto.randomUUID();function stop(){done=true;clearTimeout(timer);window.removeEventListener("message",receive)}function finish(r){if(done)return;stop();onResult(r)}function receive(e){if(e.source===frame.contentWindow&&e.origin==="null"&&e.data?.token===token&&e.data.result)finish(e.data.result)}
+if(typeof code!=="string"||code.length>10000){queueMicrotask(()=>finish({ok:false,checks:[],output:[],error:"Code length limit"}));return stop}
+const data=JSON.stringify({token,code,lesson,submit}).replace(/</g,"\\u003c").replace(/\u2028/g,"\\u2028").replace(/\u2029/g,"\\u2029");
+window.addEventListener("message",receive);frame.srcdoc='<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\' \'unsafe-eval\'; style-src \'unsafe-inline\'; form-action \'none\'; base-uri \'none\'"><style>body{font:16px system-ui;padding:12px}button,input{font:inherit;margin:4px}.active{background:#ffe09b;padding:8px}</style><main id="stage"></main><script>('+frameRunner.toString()+')('+data+')</script>';timer=setTimeout(()=>{frame.srcdoc="";finish({ok:false,checks:[],output:[],error:"Preview did not return a result."})},5000);return stop
+}

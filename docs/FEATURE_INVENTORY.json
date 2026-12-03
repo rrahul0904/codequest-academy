@@ -181,20 +181,21 @@
       "acceptance": "Eight original exercises; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "SCOPED PASS",
-      "sourceCoverage": "Public scope only; interactive behavior unverified",
+      "testStatus": "PENDING EXACT HEAD",
+      "sourceCoverage": "OBSERVED public JavaScript course objective includes events; exact source lesson behaviors UNKNOWN",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
       "evidence": "CI 9 and 10: 24 new JS solutions passed, 32 total lessons",
       "blockers": "",
-      "nextAction": "Implement DOM/events and guided projects; verify full source parity.",
+      "nextAction": "Verify six new DOM lessons and continue detailed source lesson reconciliation.",
       "implementationFiles": [
-        "public/web-content.js",
-        "public/web-runtime.js",
         "public/js-content.js",
+        "public/dom-content.js",
+        "public/dom-runtime.js",
         "public/app.js"
       ],
       "tests": [
         "tests/web-js.test.mjs",
+        "tests/dom.test.mjs",
         "tests/browser.mjs"
       ]
     },
@@ -1892,10 +1893,10 @@
       "dependencies": "Application UI and domain services",
       "priority": "P0",
       "acceptance": "Independently authored printable reference pages and download, locked until required chapters pass",
-      "status": "IMPLEMENTED",
-      "targetCoverage": "IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
-      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "status": "TESTED",
+      "targetCoverage": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "evidence": "CI 12: 164 tests and source-specification browser checks passed; direct source replay not performed",
       "implementationFiles": [
         "public/python-supplement.js",
         "public/app.js"
@@ -1920,10 +1921,10 @@
       "dependencies": "Application UI and domain services",
       "priority": "P0",
       "acceptance": "Actual Python input() reads supplied lines; varying values produce appropriate results; missing input fails",
-      "status": "IMPLEMENTED",
-      "targetCoverage": "IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
-      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "status": "TESTED",
+      "targetCoverage": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "evidence": "CI 12: 164 tests and source-specification browser checks passed; direct source replay not performed",
       "implementationFiles": [
         "public/python-engine.js",
         "public/sandbox.js"
@@ -1948,10 +1949,10 @@
       "dependencies": "Application UI and domain services",
       "priority": "P0",
       "acceptance": "Filter by difficulty and query, reset filters, show empty state",
-      "status": "IMPLEMENTED",
-      "targetCoverage": "IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
-      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "status": "TESTED",
+      "targetCoverage": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "evidence": "CI 12: 164 tests and source-specification browser checks passed; direct source replay not performed",
       "implementationFiles": [
         "public/catalog.js",
         "public/app.js"
@@ -1976,10 +1977,10 @@
       "dependencies": "Application UI and domain services",
       "priority": "P0",
       "acceptance": "All eight course entries shown; unavailable items explicitly marked, not fake links",
-      "status": "IMPLEMENTED",
-      "targetCoverage": "IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
-      "evidence": "Public source-derived specification; direct interactive comparison unavailable",
+      "status": "TESTED",
+      "targetCoverage": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "evidence": "CI 12: 164 tests and source-specification browser checks passed; direct source replay not performed",
       "implementationFiles": [
         "public/catalog.js",
         "public/app.js"
@@ -2074,6 +2075,93 @@
       ],
       "blockers": "Cloud persistence, hosting and visual equivalence not established",
       "nextAction": "Verify exact head and inspect source interaction when authorized."
+    },
+    {
+      "id": "F009.01",
+      "parentId": "F009",
+      "module": "LEARN",
+      "screen": "S04",
+      "feature": "JavaScript DOM selection and text updates",
+      "subfeature": "JavaScript DOM selection and text updates",
+      "expected": "Render actual DOM and assess selected text changes.",
+      "workflow": "Render actual DOM and assess selected text changes.",
+      "dependencies": "Browser sandbox and local progress",
+      "priority": "P0",
+      "acceptance": "Render actual DOM and assess selected text changes.",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "sourceCoverage": "OBSERVED course objective and example project; original independent specification, direct lesson equivalence unknown",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Source-informed contract; no direct source replay",
+      "implementationFiles": [
+        "public/dom-content.js",
+        "public/dom-runtime.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/dom.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Trusted assessment, source control inspection and runtime resource exhaustion protection pending",
+      "nextAction": "Verify exact head; compare authorized source interactions when available."
+    },
+    {
+      "id": "F009.02",
+      "parentId": "F009",
+      "module": "LEARN",
+      "screen": "S04",
+      "feature": "JavaScript click, input and keyboard event workflows",
+      "subfeature": "JavaScript click, input and keyboard event workflows",
+      "expected": "Assess state transitions across deterministic event sequences.",
+      "workflow": "Assess state transitions across deterministic event sequences.",
+      "dependencies": "Browser sandbox and local progress",
+      "priority": "P0",
+      "acceptance": "Assess state transitions across deterministic event sequences.",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "sourceCoverage": "OBSERVED course objective and example project; original independent specification, direct lesson equivalence unknown",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Source-informed contract; no direct source replay",
+      "implementationFiles": [
+        "public/dom-content.js",
+        "public/dom-runtime.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/dom.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Trusted assessment, source control inspection and runtime resource exhaustion protection pending",
+      "nextAction": "Verify exact head; compare authorized source interactions when available."
+    },
+    {
+      "id": "F009.03",
+      "parentId": "F009",
+      "module": "LEARN",
+      "screen": "S04",
+      "feature": "Interactive JavaScript project",
+      "subfeature": "Interactive JavaScript project",
+      "expected": "Build a checklist with add, Enter, clear, blank rejection and literal text display.",
+      "workflow": "Build a checklist with add, Enter, clear, blank rejection and literal text display.",
+      "dependencies": "Browser sandbox and local progress",
+      "priority": "P0",
+      "acceptance": "Build a checklist with add, Enter, clear, blank rejection and literal text display.",
+      "status": "IMPLEMENTED",
+      "targetCoverage": "IMPLEMENTED",
+      "sourceCoverage": "OBSERVED course objective and example project; original independent specification, direct lesson equivalence unknown",
+      "testStatus": "PENDING EXACT HEAD",
+      "evidence": "Source-informed contract; no direct source replay",
+      "implementationFiles": [
+        "public/dom-content.js",
+        "public/dom-runtime.js",
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/dom.test.mjs",
+        "tests/browser.mjs"
+      ],
+      "blockers": "Trusted assessment, source control inspection and runtime resource exhaustion protection pending",
+      "nextAction": "Verify exact head; compare authorized source interactions when available."
     }
   ]
 }
