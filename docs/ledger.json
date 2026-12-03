@@ -1,5 +1,5 @@
 {
-  "status": "Internal release NO-GO; expanded supplemental learning and provisional feature inventory",
+  "status": "Internal NO-GO; web classroom and JS expansion implemented pending verification",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -132,37 +132,31 @@
     "Public repository visibility and historic references require owner remediation",
     "Protected preview only; no production promotion",
     "Browser-local progress and grading",
-    "23 catalog subjects not playable",
+    "21 catalog subjects not playable",
     "No authenticated persistence or verified credentials"
   ],
   "lastVerified": {
-    "commit": "4745930d873e3789dad49aee9346c7d3321b5693",
-    "run": 47156138310,
-    "tests": 106,
+    "commit": "a71d2ede022d771d2e58bc0a2943e5aa561e68b9",
+    "run": 47157271914,
+    "tests": 125,
     "failed": 0,
-    "browser": "CI local server passed",
-    "audit": "No reported vulnerabilities",
-    "deployment": "dpl_BdHmmWgev55JzKmfArwdsBySEJiN READY; SQL content HTTP 200",
-    "currentTreeLeakScan": {
-      "trackedFiles": 31,
-      "matches": 0,
-      "scope": "Case-insensitive identifier scan; historical commits retained"
-    }
+    "browser": "CI browser passed",
+    "artifact": 15751323043
   },
   "inventory": {
     "path": "FEATURE_INVENTORY.json",
     "denominator": "provisional",
     "total": 78,
     "statusCounts": {
-      "TESTED": 17,
-      "PARTIALLY IMPLEMENTED": 6,
-      "IMPLEMENTED": 7,
-      "NOT STARTED": 46,
+      "TESTED": 20,
+      "PARTIALLY IMPLEMENTED": 8,
+      "IMPLEMENTED": 5,
+      "NOT STARTED": 43,
       "BLOCKED": 2
     },
     "accepted": 0
   },
-  "next": "F010 HTML/CSS isolated render and grading; first verify this commit's CI",
+  "next": "Verify new web and JS CI; F037-F040 identity and persistence",
   "history": [
     {
       "commit": "4745930d873e3789dad49aee9346c7d3321b5693",

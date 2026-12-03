@@ -21,13 +21,13 @@ export const courses=[
     "id": "html",
     "title": "HTML",
     "category": "Web",
-    "available": false
+    "available": true
   },
   {
     "id": "css",
     "title": "CSS",
     "category": "Web",
-    "available": false
+    "available": true
   },
   {
     "id": "javascript",
