@@ -1,6 +1,5 @@
 {
-  "status": "Original branding and Python project choices implemented; exact-head CI pending",
-  "source": "https://www.codedex.io/",
+  "status": "SQL curriculum and shipping-tree cleanup; latest verification pending",
   "route": "owner-created standalone repo; formal 90% comparison incomplete",
   "milestones": [
     {
@@ -130,25 +129,17 @@
     }
   ],
   "limitations": [
-    "Browser-local grading and progress; not trusted",
-    "43 Python and 8 JavaScript original exercises; remaining catalog unavailable",
-    "Checkpoint and final projects pending",
-    "Studio local preview only",
-    "No authentication or payments",
-    "No production release approval"
+    "Public repository visibility and historic references require owner remediation",
+    "Protected preview only; no production promotion",
+    "Browser-local progress and grading",
+    "23 catalog subjects not playable",
+    "No authenticated persistence or verified credentials"
   ],
   "lastVerified": {
-    "commit": "a952f20bab35cdeba4c7b69c3adf20557e680f0a",
-    "unitTests": {
-      "passed": 67,
-      "failed": 0
-    },
-    "browser": "PASS on CI local server",
-    "run": 47042602297,
-    "deployment": {
-      "id": "dpl_25VvssR8KHbfV1X4u61Xg6nCG1gK",
-      "status": "READY",
-      "target": "preview"
-    }
+    "commit": "0b858b27d18d008b8a7d356e9bcf65f8428ec992",
+    "run": 47152046895,
+    "ci": "success",
+    "preview": "READY",
+    "browser": "CI local server; deployed browser not independently verified"
   }
 }

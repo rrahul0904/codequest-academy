@@ -1,45 +1,44 @@
 {
-  "benchmark": "https://www.codedex.io/",
   "observed_at": "2026-12-03",
-  "intent": "Own CodeQuest Academy brand, artwork and original curriculum. Benchmark source functional coverage; no proprietary lesson or artwork copying.",
+  "intent": "Independent internal academy; reference investigation stored outside shipping tree.",
   "source_pages": [
     {
-      "url": "https://www.codedex.io/",
+      "referenceId": "REF-01",
       "surface": "Homepage and Learn/Practice/Build/Community/Pricing navigation",
       "status": "PARTIAL"
     },
     {
-      "url": "https://www.codedex.io/courses",
+      "referenceId": "REF-02",
       "surface": "26 subjects; 3 publicly enumerated paths",
       "status": "CATALOG_IMPLEMENTED_CONTENT_PARTIAL"
     },
     {
-      "url": "https://www.codedex.io/python",
+      "referenceId": "REF-03",
       "surface": "Course outline and exercises",
       "status": "EXERCISES_IMPLEMENTED_RUNTIME_QA_PENDING"
     },
     {
-      "url": "https://www.codedex.io/c-sharp",
+      "referenceId": "REF-04",
       "surface": "52 exercises, checkpoint, final project, certificate",
       "status": "NOT_IMPLEMENTED"
     },
     {
-      "url": "https://www.codedex.io/projects",
+      "referenceId": "REF-05",
       "surface": "Project tutorials, discovery",
       "status": "NOT_IMPLEMENTED"
     },
     {
-      "url": "https://www.codedex.io/daily-challenge",
+      "referenceId": "REF-06",
       "surface": "Practice archive",
       "status": "NOT_IMPLEMENTED"
     },
     {
-      "url": "https://www.codedex.io/pricing",
+      "referenceId": "REF-07",
       "surface": "Membership, mentor support, AI, certificates, billing",
       "status": "NOT_IMPLEMENTED"
     },
     {
-      "url": "https://www.codedex.io/educators",
+      "referenceId": "REF-08",
       "surface": "Classroom and educator access",
       "status": "NOT_IMPLEMENTED"
     }
@@ -114,7 +113,7 @@
     {
       "id": "sql",
       "title": "SQL",
-      "content_status": "NOT_STARTED",
+      "content_status": "27_ORIGINAL_EXERCISES_IMPLEMENTED_TEST_PENDING",
       "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
     },
     {
@@ -219,7 +218,6 @@
     "Catalog entries do not equal completed courses"
   ],
   "python": {
-    "source": "https://www.codedex.io/python",
     "chapters": 8,
     "exercises": 43,
     "implementation": "Original text and exercises; real Python WASM, browser-local grading",
@@ -236,5 +234,15 @@
       "finalChoices": 2,
       "localAssessment": true
     }
+  },
+  "sql": {
+    "chapters": 4,
+    "exercises": 27,
+    "assessment": "Disposable SQLite WASM; two datasets; local only",
+    "pending": [
+      "browser acceptance",
+      "project tutorials",
+      "supplemental content"
+    ]
   }
 }

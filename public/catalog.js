@@ -69,7 +69,7 @@ export const courses=[
     "id": "sql",
     "title": "SQL",
     "category": "Data",
-    "available": false
+    "available": true
   },
   {
     "id": "intermediate-javascript",

@@ -2,3 +2,5 @@ node_modules/
 public/runtime/
 playwright-report/
 test-results/
+
+public/sql-content.js
