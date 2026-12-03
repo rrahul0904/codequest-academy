@@ -1,2 +1,2 @@
 # Release verification
-Verified base preview dpl_BdHmmWgev55JzKmfArwdsBySEJiN READY at SHA 4745930d873e3789dad49aee9346c7d3321b5693; deployed SQL content HTTP 200. Local Chromium passed, live interactive browser not independently verified. No production promotion. New revision verification pending at authoring time.
+Base preview dpl_2p4P6iGPQhCmMYnuFDZVaCHgA8x9 READY at dcd5624f8b6bb3b013364dbf2a73310b62e8a08c. Web curriculum HTTP 200; account status ready:false HTTP 200 and session HTTP 503. CI 10 local browser and DB integration passed. Deployed interactive browser not independently verified. Latest patch preview verification pending.

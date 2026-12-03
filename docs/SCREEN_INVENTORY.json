@@ -75,7 +75,11 @@
         "F017",
         "F018",
         "F019",
-        "F052"
+        "F052",
+        "F010.01",
+        "F010.02",
+        "F010.03",
+        "F010.04"
       ],
       "visual": "UNVERIFIED; CI screenshot capture configured for selected screens"
     },
@@ -136,7 +140,9 @@
         "F034",
         "F035",
         "F036",
-        "F040"
+        "F040",
+        "F040.01",
+        "F040.02"
       ],
       "visual": "UNVERIFIED; CI screenshot capture configured for selected screens"
     },
@@ -175,10 +181,13 @@
       "id": "S13",
       "route": null,
       "title": "Auth/account",
-      "status": "NOT STARTED",
+      "status": "PARTIALLY IMPLEMENTED",
       "features": [
         "F037",
-        "F038"
+        "F038",
+        "F037.01",
+        "F037.02",
+        "F038.01"
       ],
       "visual": "UNVERIFIED; CI screenshot capture configured for selected screens"
     },
@@ -186,9 +195,10 @@
       "id": "S14",
       "route": null,
       "title": "Persistent services",
-      "status": "NOT STARTED",
+      "status": "PARTIALLY IMPLEMENTED",
       "features": [
-        "F039"
+        "F039",
+        "F039.01"
       ],
       "visual": "UNVERIFIED; CI screenshot capture configured for selected screens"
     },

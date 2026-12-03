@@ -1,2 +1,3 @@
 # Test plan
 npm test: generated SQL content, reference cases, negative tests and progression. npm run build: runtime asset bundle. npm run test:browser: Chromium local HTTP navigation, code run/submit, local progress, locked and unlocked projects, studio preview, SQL and supplements. npm audit --audit-level=high. Future: all control integrity, server auth/data, performance, accessibility, cross-browser, protected deployed journeys and independent inspection.
+Account browser regression runs with an actual embedded PostgreSQL DB and local HTTP adapter using the account service. Tests register, login, restore, save, conflict and sign-out. This is not a deployed managed DB or Vercel adapter acceptance test.

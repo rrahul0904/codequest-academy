@@ -1,2 +1,2 @@
-# Verified base test receipt
-SHA 4745930d873e3789dad49aee9346c7d3321b5693; GitHub Actions run 47156138310: 106 tests passed, zero failures, build and Chromium journey passed, no reported vulnerabilities. New supplemental revision not yet verified at authoring time. Use exact head workflow logs.
+# Verified receipts
+CI 9 (744282e142d7a24cca45afdf2e6ddcd725645ab2): 151 tests, 36 web reference solutions and core Chromium pass. Screenshot artifact 15767696357. CI 10 (dcd5624f8b6bb3b013364dbf2a73310b62e8a08c): 155 tests, core browser and embedded PostgreSQL account lifecycle pass. Zero reported npm vulnerabilities. New exact-head account browser regression pending.

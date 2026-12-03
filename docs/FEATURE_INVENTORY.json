@@ -165,12 +165,12 @@
       "acceptance": "Eight original exercises; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "SCOPED PASS",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "New original curriculum and isolated markup/style classroom",
+      "evidence": "CI 9 and 10: 24 new JS solutions passed, 32 total lessons",
       "blockers": "",
-      "nextAction": "Verify exact head; expand project and content coverage; independent parity audit.",
+      "nextAction": "Implement DOM/events and guided projects; verify full source parity.",
       "implementationFiles": [
         "public/web-content.js",
         "public/web-runtime.js",
@@ -193,17 +193,16 @@
       "dependencies": "Application UI and domain services",
       "acceptance": "Render, edit and assess markup and styles; execute positive and negative browser or service tests.",
       "priority": "P0",
-      "status": "IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
-      "targetCoverage": "IMPLEMENTED",
-      "evidence": "New original curriculum and isolated markup/style classroom",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 9 and 10: 36 HTML/CSS reference solutions, responsive media-query checks and script removal in Chromium",
       "blockers": "",
-      "nextAction": "Verify exact head; expand project and content coverage; independent parity audit.",
+      "nextAction": "Independently audit remaining learning objectives and visual parity.",
       "implementationFiles": [
         "public/web-content.js",
         "public/web-runtime.js",
-        "public/js-content.js",
         "public/app.js"
       ],
       "tests": [
@@ -717,12 +716,12 @@
       "acceptance": "Real authenticated accounts; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "DATABASE INTEGRATION PASS; BROWSER PENDING",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "evidence": "CI 10: PGlite schema and account lifecycle tests passed; live API status ready:false and session HTTP 503; account browser regression added",
       "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
-      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "nextAction": "Verify browser regression, provision approved isolated DB, migrate, configure preview, test live.",
       "implementationFiles": [
         "db/001_accounts.sql",
         "server/account-service.js",
@@ -731,7 +730,8 @@
         "scripts/migrate.mjs"
       ],
       "tests": [
-        "tests/account.test.mjs"
+        "tests/account.test.mjs",
+        "tests/account-browser.mjs"
       ]
     },
     {
@@ -746,12 +746,12 @@
       "acceptance": "Enforce authorization and tenant isolation; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "DATABASE INTEGRATION PASS; BROWSER PENDING",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "evidence": "CI 10: PGlite schema and account lifecycle tests passed; live API status ready:false and session HTTP 503; account browser regression added",
       "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
-      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "nextAction": "Verify browser regression, provision approved isolated DB, migrate, configure preview, test live.",
       "implementationFiles": [
         "db/001_accounts.sql",
         "server/account-service.js",
@@ -760,7 +760,8 @@
         "scripts/migrate.mjs"
       ],
       "tests": [
-        "tests/account.test.mjs"
+        "tests/account.test.mjs",
+        "tests/account-browser.mjs"
       ]
     },
     {
@@ -775,12 +776,12 @@
       "acceptance": "Durable users, progress, projects, drafts; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "DATABASE INTEGRATION PASS; BROWSER PENDING",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "evidence": "CI 10: PGlite schema and account lifecycle tests passed; live API status ready:false and session HTTP 503; account browser regression added",
       "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
-      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "nextAction": "Verify browser regression, provision approved isolated DB, migrate, configure preview, test live.",
       "implementationFiles": [
         "db/001_accounts.sql",
         "server/account-service.js",
@@ -789,7 +790,8 @@
         "scripts/migrate.mjs"
       ],
       "tests": [
-        "tests/account.test.mjs"
+        "tests/account.test.mjs",
+        "tests/account-browser.mjs"
       ]
     },
     {
@@ -804,12 +806,12 @@
       "acceptance": "Persist and restore authorized data; execute positive and negative browser or service tests.",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "DATABASE INTEGRATION PASS; BROWSER PENDING",
       "sourceCoverage": "Public scope only; interactive behavior unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "Database service and browser account UI implemented, real Postgres WASM tests configured; managed database not provisioned",
+      "evidence": "CI 10: PGlite schema and account lifecycle tests passed; live API status ready:false and session HTTP 503; account browser regression added",
       "blockers": "No approved database or preview environment credentials; trusted grading and educator/admin role enforcement pending",
-      "nextAction": "Verify tests, approve isolated database, apply schema, set preview-only credentials, test account UI and live sync.",
+      "nextAction": "Verify browser regression, provision approved isolated DB, migrate, configure preview, test live.",
       "implementationFiles": [
         "db/001_accounts.sql",
         "server/account-service.js",
@@ -818,7 +820,8 @@
         "scripts/migrate.mjs"
       ],
       "tests": [
-        "tests/account.test.mjs"
+        "tests/account.test.mjs",
+        "tests/account-browser.mjs"
       ]
     },
     {
@@ -1120,7 +1123,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1139,7 +1142,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1156,12 +1159,12 @@
       "acceptance": "Complete audited chapter and exercise inventory; test every solution and browser journey",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "SCOPED PASS",
       "sourceCoverage": "Subject inventory; details unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "New original curriculum and isolated markup/style classroom",
+      "evidence": "CI 9 and 10: 18 HTML solutions in browser",
       "blockers": "Detailed curriculum inventory and runtime",
-      "nextAction": "Verify exact head; expand project and content coverage; independent parity audit.",
+      "nextAction": "Complete content and projects against authorized scope.",
       "implementationFiles": [
         "public/web-content.js",
         "public/web-runtime.js",
@@ -1185,12 +1188,12 @@
       "acceptance": "Complete audited chapter and exercise inventory; test every solution and browser journey",
       "priority": "P0",
       "status": "PARTIALLY IMPLEMENTED",
-      "testStatus": "PENDING EXACT HEAD",
+      "testStatus": "SCOPED PASS",
       "sourceCoverage": "Subject inventory; details unverified",
       "targetCoverage": "PARTIALLY IMPLEMENTED",
-      "evidence": "New original curriculum and isolated markup/style classroom",
+      "evidence": "CI 9 and 10: 18 CSS solutions in browser",
       "blockers": "Detailed curriculum inventory and runtime",
-      "nextAction": "Verify exact head; expand project and content coverage; independent parity audit.",
+      "nextAction": "Complete content and projects against authorized scope.",
       "implementationFiles": [
         "public/web-content.js",
         "public/web-runtime.js",
@@ -1216,7 +1219,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1235,7 +1238,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1254,7 +1257,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1273,7 +1276,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1292,7 +1295,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1311,7 +1314,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1330,7 +1333,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1349,7 +1352,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1368,7 +1371,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1387,7 +1390,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1406,7 +1409,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1425,7 +1428,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1444,7 +1447,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1463,7 +1466,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1482,7 +1485,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1501,7 +1504,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1520,7 +1523,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1539,7 +1542,7 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
@@ -1558,10 +1561,270 @@
       "status": "NOT STARTED",
       "testStatus": "NOT RUN",
       "sourceCoverage": "Subject inventory; details unverified",
-      "targetCoverage": "Catalog inventory only",
+      "targetCoverage": "NOT STARTED",
       "evidence": "No playable content",
       "blockers": "Detailed curriculum inventory and runtime",
       "nextAction": "Investigate and implement complete original course"
+    },
+    {
+      "id": "F010.01",
+      "parentId": "F010",
+      "module": "LEARN",
+      "feature": "HTML editor: sanitize markup and remove scripts/unsafe attributes",
+      "subfeature": "HTML editor: sanitize markup and remove scripts/unsafe attributes",
+      "screen": "S04",
+      "expected": "HTML editor: sanitize markup and remove scripts/unsafe attributes",
+      "workflow": "HTML editor: sanitize markup and remove scripts/unsafe attributes",
+      "dependencies": "Application UI and domain services",
+      "acceptance": "HTML editor: sanitize markup and remove scripts/unsafe attributes with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 9 and 10 wrong markup/script removal",
+      "implementationFiles": [
+        "public/web-runtime.js"
+      ],
+      "tests": [
+        "tests/browser.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F010.02",
+      "parentId": "F010",
+      "module": "LEARN",
+      "feature": "HTML assessment: selector, text, attributes and counts",
+      "subfeature": "HTML assessment: selector, text, attributes and counts",
+      "screen": "S04",
+      "expected": "HTML assessment: selector, text, attributes and counts",
+      "workflow": "HTML assessment: selector, text, attributes and counts",
+      "dependencies": "Application UI and domain services",
+      "acceptance": "HTML assessment: selector, text, attributes and counts with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 9 and 10 all 18 HTML solutions",
+      "implementationFiles": [
+        "public/web-runtime.js"
+      ],
+      "tests": [
+        "tests/browser.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F010.03",
+      "parentId": "F010",
+      "module": "LEARN",
+      "feature": "CSS assessment: computed style at deterministic viewport widths",
+      "subfeature": "CSS assessment: computed style at deterministic viewport widths",
+      "screen": "S04",
+      "expected": "CSS assessment: computed style at deterministic viewport widths",
+      "workflow": "CSS assessment: computed style at deterministic viewport widths",
+      "dependencies": "Application UI and domain services",
+      "acceptance": "CSS assessment: computed style at deterministic viewport widths with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 9 and 10 all 18 CSS solutions",
+      "implementationFiles": [
+        "public/web-runtime.js"
+      ],
+      "tests": [
+        "tests/browser.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F010.04",
+      "parentId": "F010",
+      "module": "LEARN",
+      "feature": "Web lesson controls: Run, Submit, Reset, hints and navigation",
+      "subfeature": "Web lesson controls: Run, Submit, Reset, hints and navigation",
+      "screen": "S04",
+      "expected": "Web lesson controls: Run, Submit, Reset, hints and navigation",
+      "workflow": "Web lesson controls: Run, Submit, Reset, hints and navigation",
+      "dependencies": "Application UI and domain services",
+      "acceptance": "Web lesson controls: Run, Submit, Reset, hints and navigation with positive and negative test evidence",
+      "priority": "P0",
+      "status": "PARTIALLY IMPLEMENTED",
+      "testStatus": "PENDING",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "PARTIALLY IMPLEMENTED",
+      "evidence": "CI 9 and 10 Submit/Reset/hint tested; dedicated Run and next navigation pending",
+      "implementationFiles": [
+        "public/app.js"
+      ],
+      "tests": [
+        "tests/browser.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F037.01",
+      "parentId": "F037",
+      "module": "AUTH",
+      "feature": "Invite validation and password hashing",
+      "subfeature": "Invite validation and password hashing",
+      "screen": "S13",
+      "expected": "Invite validation and password hashing",
+      "workflow": "Invite validation and password hashing",
+      "dependencies": "Identity and database",
+      "acceptance": "Invite validation and password hashing with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 10 account lifecycle",
+      "implementationFiles": [
+        "server/account-service.js"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F037.02",
+      "parentId": "F037",
+      "module": "AUTH",
+      "feature": "Session expiry, secure cookie and sign-out",
+      "subfeature": "Session expiry, secure cookie and sign-out",
+      "screen": "S13",
+      "expected": "Session expiry, secure cookie and sign-out",
+      "workflow": "Session expiry, secure cookie and sign-out",
+      "dependencies": "Identity and database",
+      "acceptance": "Session expiry, secure cookie and sign-out with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 10 account lifecycle",
+      "implementationFiles": [
+        "server/account-service.js"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F038.01",
+      "parentId": "F038",
+      "module": "AUTH",
+      "feature": "Request-origin protection and account isolation",
+      "subfeature": "Request-origin protection and account isolation",
+      "screen": "S13",
+      "expected": "Request-origin protection and account isolation",
+      "workflow": "Request-origin protection and account isolation",
+      "dependencies": "Identity and database",
+      "acceptance": "Request-origin protection and account isolation with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 10 origin and cross-account tests",
+      "implementationFiles": [
+        "server/account-service.js"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F039.01",
+      "parentId": "F039",
+      "module": "DATA",
+      "feature": "PostgreSQL schema migration",
+      "subfeature": "PostgreSQL schema migration",
+      "screen": "S14",
+      "expected": "PostgreSQL schema migration",
+      "workflow": "PostgreSQL schema migration",
+      "dependencies": "Identity and database",
+      "acceptance": "PostgreSQL schema migration with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 10 embedded Postgres migration",
+      "implementationFiles": [
+        "db/001_accounts.sql"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F040.01",
+      "parentId": "F040",
+      "module": "DATA",
+      "feature": "Snapshot version conflict and validation",
+      "subfeature": "Snapshot version conflict and validation",
+      "screen": "S09",
+      "expected": "Snapshot version conflict and validation",
+      "workflow": "Snapshot version conflict and validation",
+      "dependencies": "Identity and database",
+      "acceptance": "Snapshot version conflict and validation with positive and negative test evidence",
+      "priority": "P0",
+      "status": "TESTED",
+      "testStatus": "SCOPED PASS",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "TESTED",
+      "evidence": "CI 10 snapshot lifecycle and malformed payload",
+      "implementationFiles": [
+        "server/account-service.js"
+      ],
+      "tests": [
+        "tests/account.test.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
+    },
+    {
+      "id": "F040.02",
+      "parentId": "F040",
+      "module": "DATA",
+      "feature": "Browser account save/restore and stale snapshot recovery",
+      "subfeature": "Browser account save/restore and stale snapshot recovery",
+      "screen": "S09",
+      "expected": "Browser account save/restore and stale snapshot recovery",
+      "workflow": "Browser account save/restore and stale snapshot recovery",
+      "dependencies": "Identity and database",
+      "acceptance": "Browser account save/restore and stale snapshot recovery with positive and negative test evidence",
+      "priority": "P0",
+      "status": "IMPLEMENTED",
+      "testStatus": "PENDING",
+      "sourceCoverage": "Reference detail unverified",
+      "targetCoverage": "IMPLEMENTED",
+      "evidence": "New exact-head browser regression pending",
+      "implementationFiles": [
+        "public/account-ui.js"
+      ],
+      "tests": [
+        "tests/account-browser.mjs"
+      ],
+      "blockers": "Independent/live parity not established",
+      "nextAction": "Retain scoped evidence and verify full live integration where applicable."
     }
   ]
 }

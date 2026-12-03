@@ -65,19 +65,19 @@
     {
       "id": "html",
       "title": "HTML",
-      "content_status": "NOT_STARTED",
+      "content_status": "18_ORIGINAL_EXERCISES_BROWSER_TESTED_PARTIAL",
       "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
     },
     {
       "id": "css",
       "title": "CSS",
-      "content_status": "NOT_STARTED",
+      "content_status": "18_ORIGINAL_EXERCISES_BROWSER_TESTED_PARTIAL",
       "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
     },
     {
       "id": "javascript",
       "title": "JavaScript",
-      "content_status": "8_ORIGINAL_EXERCISES_PARTIAL",
+      "content_status": "32_ORIGINAL_EXERCISES_TESTED_PARTIAL",
       "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
     },
     {

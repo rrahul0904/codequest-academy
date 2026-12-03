@@ -1,2 +1,2 @@
 # Release readiness
-NO-GO. Missing durable identity and data, trusted grader, 23 non-playable subjects, complete JavaScript, extensive product modules, independent QA and repository confidentiality. See BLOCKERS.md and FEATURE_INVENTORY.json.
+NO-GO. 21 subjects lack executable lessons; remaining course breadth, trusted grading, live managed DB/account integration, supporting features, full source and visual parity, confidentiality and independent QA pending. Canonical inventory: FEATURE_INVENTORY.json.
