@@ -1,0 +1,8 @@
+import test from "node:test";import assert from "node:assert/strict";import {evaluate,award} from "../public/engine.js";import {lessons} from "../public/content.js";const solutions={"hello":"console.log('Ready')","variables":"let supplies=12; console.log(supplies)","math":"console.log(7*6)","branch":"function access(level){return level>=3?'open':'locked'}","loop":"function sumTo(n){let s=0;for(let i=1;i<=n;i++)s+=i;return s}","arrays":"function countHigh(values){return values.filter(v=>v>10).length}","strings":"function beacon(name){return 'CQ-'+name.toUpperCase()}","objects":"function crewSize(crew){return crew.members.length}"};
+for(const l of lessons)test("reference solution "+l.id,()=>assert.equal(evaluate(solutions[l.id],l).ok,true));
+test("incorrect output rejected",()=>assert.equal(evaluate("console.log('wrong')",lessons[0]).ok,false));
+test("incorrect function rejected",()=>assert.equal(evaluate("function access(){return 'open'}",lessons[3]).ok,false));
+test("syntax failure",()=>assert.equal(evaluate("function {",lessons[0]).ok,false));
+test("run is not grading",()=>assert.deepEqual(evaluate("console.log('wrong')",lessons[0],false).checks,[]));
+test("XP cannot be awarded twice via normal UI logic",()=>{let s=award({xp:0,completed:[]},"hello");assert.equal(award(s,"hello").xp,50)});
+test("oversize rejected",()=>assert.equal(evaluate(" ".repeat(10001),lessons[0]).ok,false));

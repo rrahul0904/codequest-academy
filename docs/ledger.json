@@ -1,0 +1,140 @@
+{
+  "status": "preview candidate; no production acceptance",
+  "source": "https://www.codedex.io/",
+  "route": "owner-created standalone repo; formal 90% comparison incomplete",
+  "milestones": [
+    {
+      "id": "V01",
+      "name": "Source investigation",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V02",
+      "name": "Portfolio identity",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V03",
+      "name": "Original design",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V04",
+      "name": "Application shell",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V05",
+      "name": "Auth",
+      "status": "PENDING"
+    },
+    {
+      "id": "V06",
+      "name": "Database",
+      "status": "PENDING"
+    },
+    {
+      "id": "V07",
+      "name": "Curriculum",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V08",
+      "name": "Learning journeys",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V09",
+      "name": "Runtime",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V10",
+      "name": "Grading",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V11",
+      "name": "Content factory",
+      "status": "PENDING"
+    },
+    {
+      "id": "V12",
+      "name": "Practice",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V13",
+      "name": "Gamification",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V14",
+      "name": "Dashboard",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V15",
+      "name": "Build Studio",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V16",
+      "name": "Publishing",
+      "status": "PENDING"
+    },
+    {
+      "id": "V17",
+      "name": "AI tutoring",
+      "status": "PENDING"
+    },
+    {
+      "id": "V18",
+      "name": "Community",
+      "status": "PENDING"
+    },
+    {
+      "id": "V19",
+      "name": "Mentoring",
+      "status": "PENDING"
+    },
+    {
+      "id": "V20",
+      "name": "Certificates",
+      "status": "PENDING"
+    },
+    {
+      "id": "V21",
+      "name": "Classrooms",
+      "status": "PENDING"
+    },
+    {
+      "id": "V22",
+      "name": "Billing",
+      "status": "PENDING"
+    },
+    {
+      "id": "V23",
+      "name": "Admin",
+      "status": "PENDING"
+    },
+    {
+      "id": "V24",
+      "name": "Security QA",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "V25",
+      "name": "Vercel release",
+      "status": "PARTIAL"
+    }
+  ],
+  "limitations": [
+    "Browser-local progress only",
+    "Client-visible grading, not trusted",
+    "JavaScript only",
+    "Studio previews only, no publication",
+    "No authentication or payments",
+    "CI and deployed browser must be verified"
+  ]
+}

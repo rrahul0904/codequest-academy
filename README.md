@@ -1,3 +1,4 @@
 # CodeQuest Academy
+Original interactive coding academy. Preview slice: eight JavaScript missions, browser-local practice, sandboxed project preview. No accounts, server-authoritative grading, payments or public project hosting yet.
 
-Original coding learning platform. Initial preview is a browser-local learning slice, not production or authoritative certification. No private assets or secrets are included. See `docs/ledger.json` for milestone status.
+Run: node --test tests/*.test.mjs; then python3 -m http.server 8000 --directory public. See docs/ledger.json. Vercel static output directory: public.

@@ -1,0 +1,1 @@
+import {readFileSync} from "node:fs";import {lessons} from "../public/content.js";if(new Set(lessons.map(l=>l.id)).size!==lessons.length)throw Error("duplicate lesson");for(const p of ["index.html","app.js","style.css","worker.js","engine.js"])readFileSync(new URL("../public/"+p,import.meta.url));console.log("Static build inputs validated:",lessons.length,"missions");
