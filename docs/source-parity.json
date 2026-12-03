@@ -1,7 +1,7 @@
 {
   "benchmark": "https://www.codedex.io/",
   "observed_at": "2026-12-03",
-  "intent": "Source-led functional and visual parity; no scope substitutions. Exact protected content/assets require permission or verified license; independently author equivalents otherwise.",
+  "intent": "Own CodeQuest Academy brand, artwork and original curriculum. Benchmark source functional coverage; no proprietary lesson or artwork copying.",
   "source_pages": [
     {
       "url": "https://www.codedex.io/",
@@ -60,7 +60,7 @@
     {
       "id": "python",
       "title": "Python",
-      "content_status": "43_ORIGINAL_EXERCISES_8_CHAPTERS_IMPLEMENTED_PROJECTS_PENDING",
+      "content_status": "43_ORIGINAL_EXERCISES_8_CHAPTERS_5_PROJECT_CHOICES_IMPLEMENTED",
       "rights_status": "SOURCE_CONTENT_NOT_IMPORTED"
     },
     {
@@ -224,14 +224,17 @@
     "exercises": 43,
     "implementation": "Original text and exercises; real Python WASM, browser-local grading",
     "pending": [
-      "checkpoint project",
-      "final project",
-      "chapter rewards",
       "bonus articles",
       "challenge packs",
       "verified credentials",
       "authenticated cross-device progress",
-      "exact visual comparison"
-    ]
+      "independent visual comparison",
+      "exact-head project browser acceptance"
+    ],
+    "projects": {
+      "checkpointChoices": 3,
+      "finalChoices": 2,
+      "localAssessment": true
+    }
   }
 }
